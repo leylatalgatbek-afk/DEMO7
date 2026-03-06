@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Browser extensions manager UI</title>
+<style>
+    .booo:hover{
+        background-color: red;
+    }
+</style>
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  </head>
+  <body style="background-color: darkblue; padding: 20px 60px">
+    <div
+      class="top"
+      style="
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px;
+        background-color: blue;
+        opacity: 0.8;
+        border-radius: 10px;
+      "
+    >
+      <img src="assets/images/logo.svg" />
+      <div>
+        <button class="btnn" style="background-color: black; color: white">
+          Dark
+        </button>
+        <button class="btn" style="background-color: white">Light</button>
+      </div>
+    </div>
+    <div
+      class="Ext"
+      style="display: flex; justify-content: space-between; align-items: center"
+    >
+      <h1 style="color: white">Extensions List</h1>
+      <div>
+        <a href="index.html">
+            <button class="booo" style="border-radius: 10px; padding: 5px">
+          All
+        </button>
+        </a>
+        
+        <a href="Active.html">
+            <button class="booo" style="border-radius: 10px; padding: 5px">
+          Active
+        </button>
+        </a>
+        
+        <a href="inactive.html">
+            <button class="booo" style="border-radius: 10px; padding: 5px">
+          Inactive
+        </button>
+        </a>
+        
+      </div>
+    </div>
+
+    <div style="display: flex; flex-direction: column; gap: 30px">
+      <div class="1row" style="display: flex; gap: 20px">
+        <div
+          class="box1"
+          style="
+            background-color: black;
+            color: white;
+            padding: 15px;
+            display: flex;
+            flex-direction: column;
+            width: 270px;
+            gap: 6px;
+            border-radius: 15px;
+          "
+        >
+          <div style="display: flex; gap: 7px">
+            <img
+              style="width: 40px; height: 40px"
+              src="assets/images/logo-devlens.svg"
+            />
+
+            <p style="opacity: 0.7">
+              <b>DevLens</b><br />Quickly inspect page layouts and visualize
+              element boundaries.
+            </p>
+          </div>
+
+          <button style="border-radius: 10px; padding: 5px">Remove</button>
+        </div>
+        <div
+          class="box1"
+          style="
+            background-color: black;
+            color: white;
+            padding: 15px;
+            display: flex;
+            flex-direction: column;
+            width: 270px;
+            gap: 6px;
+            border-radius: 15px;
+          "
+        >
+          <div style="display: flex; gap: 7px">
+            <img
+              style="width: 40px; height: 40px"
+              src="assets/images/logo-style-spy.svg"
+            />
+
+            <p style="opacity: 0.7">
+              <b>StyleSpy</b><br />Instantly analyze and copy CSS from any
+              webpage element.
+            </p>
+          </div>
+
+          <button style="border-radius: 10px; padding: 5px">Remove</button>
+        </div>
+        <div
+          class="box1"
+          style="
+            background-color: black;
+            color: white;
+            padding: 15px;
+            display: flex;
+            flex-direction: column;
+            width: 270px;
+            gap: 6px;
+            border-radius: 15px;
+          "
+        >
+          <div style="display: flex; gap: 7px">
+            <img
+              style="width: 40px; height: 40px"
+              src="assets/images/logo-json-wizard.svg"
+            />
+
+            <p style="opacity: 0.7">
+              <b>JSONWizard</b><br />Formats, validates, and prettifies JSON
+              responses in-browser.
+            </p>
+          </div>
+
+          <button style="border-radius: 10px; padding: 5px">Remove</button>
+        </div>
+      </div>
+
+      <div class="2row" style="display: flex; gap: 20px">
+        <div
+          class="box1"
+          style="
+            background-color: black;
+            color: white;
+            padding: 15px;
+            display: flex;
+            flex-direction: column;
+            width: 270px;
+            gap: 6px;
+            border-radius: 15px;
+          "
+        >
+          <div style="display: flex; gap: 7px">
+            <img
+              style="width: 40px; height: 40px"
+              src="assets/images/logo-tab-master-pro.svg"
+            />
+
+            <p style="opacity: 0.7">
+              <b>TabMaster Pro</b><br />Quickly inspect page layouts and
+              visualize element boundaries.
+            </p>
+          </div>
+
+          <button style="border-radius: 10px; padding: 5px">Remove</button>
+        </div>
+        
+
+          
+        </div>
+        
+      </div>
+    </div>
+    <script>
+      const btn = document.querySelector(".btn");
+      btn.addEventListener("click", function () {
+        document.querySelector("body").style.backgroundColor = "white";
+        document.querySelector("h1").style.color = "black";
+      });
+
+      const btnn = document.querySelector(".btnn");
+      btnn.addEventListener("click", function () {
+        document.querySelector("body").style.backgroundColor = "darkblue";
+        document.querySelector("h1").style.color = "white";
+      });
+    </script>
+  </body>
+</html>
